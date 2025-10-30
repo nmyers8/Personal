@@ -4,7 +4,7 @@
 # Cup Draws. Only 32 countries can be chosen (the number of teams who participated in the 2022 World Cup), and they must be chosen 
 # based on how many teams FIFA allowed to qualify for the 2022 World Cup from each Federation. For example, the user must select 13 
 # UEFA teams, 5 CAF teams, etc. Countries are at first sorted into four pots; the host team is the first team sorted into pot 1, and 
-# the remaining teams are sorted into pots based on their World Ranking. 
+# the remaining teams are sorted into pots based on their official FIFA World Ranking. 
 # 
 # On rare occasions a team is unable to be sorted; should this happen it is printed to the terminal.
 #
